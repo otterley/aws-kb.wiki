@@ -1,0 +1,1 @@
+The key thing you need to know is that AMIs are encrypted using KMS keys.
